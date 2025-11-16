@@ -1,0 +1,1 @@
+ALTER TABLE `author` ADD `image` text NOT NULL;
